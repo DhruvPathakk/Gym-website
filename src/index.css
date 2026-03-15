@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@config {
+  darkMode: 'class'
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html, body {
+    @apply bg-gray-100 text-black;
+    min-height: 100vh;
+  }
+}
